@@ -1,13 +1,13 @@
-<p align="center">
-  <img src="./cover.webp" width="100%" alt="NOeSIS 诉说谎言的记忆之物语 · FHD 版简体中文补丁">
-</p>
+<h1 align="center">
+  <a href="https://yansgod.github.io/NOeSIS-FHD-zh-CN/"><img src="./cover.webp" width="100%" alt="NOeSIS 诉说谎言的记忆之物语 · FHD 版简体中文汉化补丁 · YanSGod"></a>
+</h1>
 
 <p align="center">
   <a href="https://github.com/YanSGod/NOeSIS-FHD-zh-CN/releases/download/v1.0.0-rc1/NOeSIS_FHD_zh-CN_v1.0.0-rc1.zip"><img src="./download.svg" width="244" alt="下载简中补丁 ZIP，约 7.3 MiB"></a>
 </p>
 
 <p align="center">
-  <strong>v1.0.0-rc1</strong>　·　7.3 MiB　·　<a href="https://github.com/YanSGod/NOeSIS-FHD-zh-CN/releases/tag/v1.0.0-rc1">版本说明与备用下载</a>　·　<a href="https://github.com/YanSGod/NOeSIS-FHD-zh-CN/issues">反馈问题</a>
+  <a href="https://yansgod.github.io/NOeSIS-FHD-zh-CN/">YanSGod 补丁主页</a>　·　<strong>v1.0.0-rc1</strong>　·　7.3 MiB　·　<a href="https://github.com/YanSGod/NOeSIS-FHD-zh-CN/releases/tag/v1.0.0-rc1">备用下载</a>　·　<a href="https://github.com/YanSGod/NOeSIS-FHD-zh-CN/issues">反馈问题</a>
 </p>
 
 把《NOeSIS 诉说谎言的记忆之物语》旧版的中文搬到了 Steam 超高清版。画面和演出沿用 FHD 版，标题里那枚绿色十字也换回了中文。为了接近原版对白的字形，还做了一套中文圆体 **Firefly Round SC**。
