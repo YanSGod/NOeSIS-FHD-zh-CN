@@ -37,9 +37,13 @@
   "mainEntity": {
     "@type": "SoftwareApplication",
     "name": "NOeSIS FHD 简体中文汉化补丁",
+    "alternateName": "NOeSIS FHD Simplified Chinese Patch",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Windows 10, Windows 11",
+    "inLanguage": "zh-Hans",
+    "softwareRequirements": "NOeSIS FHD (Steam App 2151750, Build 9521055)",
     "softwareVersion": "1.0.0-rc1",
+    "releaseNotes": "https://github.com/YanSGod/NOeSIS-FHD-zh-CN/releases/tag/v1.0.0-rc1",
     "downloadUrl": "https://github.com/YanSGod/NOeSIS-FHD-zh-CN/releases/download/v1.0.0-rc1/NOeSIS_FHD_zh-CN_v1.0.0-rc1.zip",
     "fileSize": "7654649 bytes",
     "url": "https://github.com/YanSGod/NOeSIS-FHD-zh-CN",
@@ -51,6 +55,7 @@
   }
 }
 </script>
+<script src="./verify.js" defer></script>
 <style>
 :root{color-scheme:dark;--ink:#e9f4f0;--sub:#a9c0c4;--mint:#9ce9ca;--deep:#081519;--line:#20373d;--serif:Georgia,"Songti SC","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif}
 *{box-sizing:border-box}
@@ -108,6 +113,9 @@ summary:after{content:"+";color:var(--mint);font:300 22px/1 Arial,sans-serif}
 details[open] summary:after{content:"−"}
 summary:hover{color:var(--mint)}
 details p{padding:0 24px 16px 2px}
+#verify input{display:block;max-width:100%;margin:10px 0;font:inherit}
+#verify input::file-selector-button{background:var(--mint);color:var(--deep);border:0;border-radius:5px;font:inherit;padding:5px 12px;cursor:pointer}
+#verify output{display:block;color:var(--mint);font-weight:600}
 .faq .block-h{margin-bottom:5px}
 .about p+p{margin-top:10px}
 footer{margin-top:45px;gap:20px;padding:25px 0 33px;border-top:1px solid var(--line);color:#8fa7aa;font-size:13px}
@@ -160,8 +168,8 @@ summary{font-size:15px}p{font-size:14px}
 <section id="install">
   <div class="block-h"><h2>安装说明</h2></div>
   <ol class="steps">
-    <li><h3><span>01</span>确认版本</h3><p>只需安装 Steam 库里带 <strong>超高清 FHD 版</strong> 的那一项。旧版 NOeSIS01 自带中文，不用打补丁。</p></li>
-    <li><h3><span>02</span>解压并检查</h3><p>退出游戏，完整解压 ZIP。打开 <strong>NOeSIS 中文补丁.exe</strong>，确认目录后点「仅检查文件」。</p></li>
+    <li><h3><span>01</span>确认版本</h3><p>只需安装 Steam 的 <strong>超高清 FHD 版</strong>（App 2151750）。旧版 NOeSIS01（App 1246020）自带中文。</p></li>
+    <li><h3><span>02</span>解压并检查</h3><p>退出游戏，完整解压 ZIP，保留 <code>data</code> 文件夹。打开 <strong>NOeSIS 中文补丁.exe</strong>，确认目录后点「仅检查文件」。</p></li>
     <li><h3><span>03</span>安装简中</h3><p>检查通过后，点<strong>「安装或更新简中」</strong>。等程序提示完成，就能照常从 Steam 启动游戏了。</p></li>
   </ol>
   <div class="row"><span>两个版本的存档不能直接通用。切回日文或更新游戏前，先退出游戏，再点「还原日文」。</span><a href="#faq">查看常见问题 ↓</a></div>
@@ -169,28 +177,24 @@ summary{font-size:15px}p{font-size:14px}
 <section class="about">
   <div class="block-h"><h2>关于这份补丁</h2></div>
   <p>这份补丁把《NOeSIS 诉说谎言的记忆之物语》的旧版中文移到了 Steam 超高清版。画面、演出和分支沿用 FHD 版，标题里的绿色十字也换回了中文。为了接近原来的对白字形，还专门做了一套中文圆体 <strong>Firefly Round SC</strong>。</p>
-  <p>本篇沿用 <strong>hikare</strong> 的旧版汉化，移植和校对用到了 AI。追加篇由 AI 补译，还需要校对。部分图片、按钮和视频可能保留原文，全部路线和存读档还没测完。碰到错字、挡字或卡住的地方，可以在 <a href="https://github.com/YanSGod/NOeSIS-FHD-zh-CN/issues">GitHub 留个截图</a>，说一下是哪一章。</p>
+  <p>本篇沿用 <strong>hikare</strong> 的旧版汉化，移植和校对用到了 AI。追加篇的 1,876 条文本由 AI 补译，还需要校对。部分图片、按钮和视频可能保留原文，全部路线和存读档还没测完。碰到错字、挡字或卡住的地方，可以在 <a href="https://github.com/YanSGod/NOeSIS-FHD-zh-CN/issues">GitHub 留个截图</a>，说一下是哪一章。</p>
 </section>
 <section id="faq" class="faq">
   <div class="block-h"><h2>常见问题</h2></div>
   <details><summary>Steam 库里只有旧版，高清版在哪？</summary><p>在 <a href="https://store.steampowered.com/app/1246020/?l=schinese">Steam 商店页</a> 找「加入游戏测试」，然后在库里安装名字带 FHD 的那一项（App 2151750）。本补丁只对应 Windows 版构建 9521055。</p></details>
   <details><summary>程序没找到游戏目录怎么办？</summary><p>在 Steam 库里右键高清版，选「管理」→「浏览本地文件」。回到补丁程序点「浏览…」，选中该目录下的 <code>NOeSIS HD.exe</code>。如果提示版本不符，请先别覆盖文件。</p></details>
   <details><summary>装过早期试用包，怎么更新？</summary><p>用新版程序点「安装或更新简中」。如果提示选择备份，选旧补丁目录里的 <code>原版备份\9521055</code>。请保留原始备份，别用打过补丁的文件代替。</p></details>
+  <details><summary>日文原件备份在哪？Steam 更新后还能还原吗？</summary><p>游戏目录里的 <code>NOeSIS_zh-Hans_Backup\9521055</code> 存着四份原件。更新前请先「还原日文」。如果 Steam 已更新或验证过文件，先等它结束，再退出游戏点「仅检查文件」。遇到版本不符或备份损坏请保留现状，别混用其他版本的文件。</p></details>
   <details><summary>原作和旧版汉化由谁制作？</summary><p>原作 <span lang="ja">NOeSIS -嘘を吐いた記憶の物語-</span> 由 Classic Chocolat 制作。旧版片尾署名为汉化、校对与润色 hikare，图片修改 hikare、兔兔，程序修改 ioncannon。FHD 版简中补丁由 YanSGod 移植和发布，字体基于 Noto Sans SC 改制，许可随包附带。</p></details>
-  <details id="verify"><summary>如何核对下载的 ZIP 文件？</summary><p>文件名为 <code>NOeSIS_FHD_zh-CN_v1.0.0-rc1.zip</code>，大小为 7,654,649 字节。可将文件的 SHA-256 与下方校验值比对。</p><p><code>DEA1D4014B85700D817DBBEEEFB13D593C69AA721489913B98C2F695B29C77EC</code></p></details>
+  <details id="verify">
+    <summary>如何核对下载的 ZIP 文件？</summary>
+    <p>请选择 <code>NOeSIS_FHD_zh-CN_v1.0.0-rc1.zip</code>，大小为 <data value="7654649">7,654,649</data> 字节。备用下载页里的 Source code 不含安装程序。</p>
+    <p><label hidden>选择未解压的 ZIP，浏览器只在本机核对，不上传文件。<input type="file" accept=".zip" id="zip"></label><output for="zip" aria-live="polite"></output></p>
+    <p>SHA-256<br><code class="sha256">DEA1D4014B85700D817DBBEEEFB13D593C69AA721489913B98C2F695B29C77EC</code></p>
+  </details>
 </section>
 </div>
 </main>
-<script>
-function revealChecksum() {
-  if (location.hash === '#verify') document.getElementById('verify').open = true;
-}
-addEventListener('hashchange',revealChecksum);
-document.querySelector('a[href="#verify"]').addEventListener('click',() => {
-  document.getElementById('verify').open = true;
-});
-revealChecksum();
-</script>
 <footer><span>YanSGod　·　非官方免费汉化补丁，不含游戏本体。封面为 AI 绘制的宣传图。</span><a href="https://github.com/YanSGod/NOeSIS-FHD-zh-CN">GitHub 仓库 ↗</a></footer>
 </div>
 </body>
